@@ -45,3 +45,12 @@ Makefile
 # Logs
 *.log
 *.tlog
+
+# Google Test библиотеки
+libs/
+
+# vcpkg
+vcpkg/
+
+# Исполняемые файлы тестов
+tests/*.exe
