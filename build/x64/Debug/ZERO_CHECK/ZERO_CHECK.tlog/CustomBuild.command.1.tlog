@@ -1,0 +1,10 @@
+^C:\USERS\TEST\DESKTOP\LABA3333\BUILD\CMAKEFILES\6112EB68CC3800FE291898E9769ECF10\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/Test/Desktop/Laba3333 -BC:/Users/Test/Desktop/Laba3333/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Test/Desktop/Laba3333/build/Lab03_Figures.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
