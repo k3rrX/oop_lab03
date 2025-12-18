@@ -1,0 +1,47 @@
+# Build directories
+build/
+build-*/
+Debug/
+Release/
+x64/
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Object files
+*.o
+*.obj
+
+# Libraries
+*.lib
+*.a
+*.dll
+*.so
+*.dylib
+
+# IDE files
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Temporary files
+*.tmp
+*.temp
+
+# PDB files
+*.pdb
+*.idb
+
+# Logs
+*.log
+*.tlog
